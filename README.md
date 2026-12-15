@@ -23,5 +23,5 @@ I build small tools for work I do on my own devices: searching notes, checking d
 
 ## Elsewhere
 
-- **Hugging Face:** [Document Desk](https://huggingface.co/spaces/sharah/document-desk), [Local Model Scorecard](https://huggingface.co/spaces/sharah/local-model-scorecard), and the [original three-language eval set](https://huggingface.co/datasets/sharah/tri-lingual-eval-cards).
+- **Hugging Face:** [Document Desk](https://huggingface.co/spaces/sharah/document-desk), [Local Model Scorecard](https://huggingface.co/spaces/sharah/local-model-scorecard), and the [six-language eval set](https://huggingface.co/datasets/sharah/tri-lingual-eval-cards).
 - **Retro handheld forks:** [dArkOS-MAK](https://github.com/Shahal806/dArkOS-MAK), [R36S compatibility lists](https://github.com/Shahal806/R36S-Game-Compatibility-Lists), and [PortMaster](https://github.com/Shahal806/PortMaster).
