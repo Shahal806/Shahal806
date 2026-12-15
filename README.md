@@ -4,7 +4,7 @@ I build small tools for work I do on my own devices: searching notes, checking d
 
 ## Featured projects
 
-<details>
+<details open>
 <summary>Document Desk</summary>
 
 [![Document Desk project illustration](assets/document.svg)](https://shahal806.github.io/document-desk/)
@@ -13,7 +13,7 @@ Find exact passages with line numbers. [Open demo](https://shahal806.github.io/d
 
 </details>
 
-<details>
+<details open>
 <summary>Local Model Scorecard</summary>
 
 [![Local Model Scorecard project illustration](assets/scorecard.svg)](https://huggingface.co/spaces/sharah/local-model-scorecard)
@@ -22,7 +22,7 @@ Compare two answers blind, then reveal the result. [Open demo](https://huggingfa
 
 </details>
 
-<details>
+<details open>
 <summary>Pocket Llama Portable</summary>
 
 [![Pocket Llama Portable project illustration](assets/pocket.svg)](https://huggingface.co/sharah/pocket-llama-qwen25-1.5b)

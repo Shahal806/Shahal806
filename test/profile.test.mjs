@@ -18,7 +18,7 @@ test('profile has three clickable local graphics and valid artwork', async () =>
 
 test('all three project groups have an expandable heading', async () => {
   const doc = await read('README.md');
-  const sections = [...doc.matchAll(/<details>\s*<summary>([^<]+)<\/summary>[\s\S]*?<\/details>/g)];
+  const sections = [...doc.matchAll(/<details open>\s*<summary>([^<]+)<\/summary>[\s\S]*?<\/details>/g)];
   assert.equal(sections.length, 3);
   assert.equal(new Set(sections.map(([, heading]) => heading)).size, 3);
   assert.doesNotMatch(doc, /<script|<iframe/i);
