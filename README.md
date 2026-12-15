@@ -1,6 +1,10 @@
-# Hi, I'm Kaizen - I build practical offline-first tools
+# Hi, we build practical, offline-first tools.
 
-I make small tools for my own devices: searching notes, checking downloads, comparing model answers, and running AI offline.
+Hi, we build practical, offline-first tools.
+
+Simple software. Local processing. Privacy by design.
+
+Built for everyday problems, without unnecessary dependencies or cloud reliance.
 
 ## Try a tool
 
