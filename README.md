@@ -1,4 +1,4 @@
-# Hi, I’m Shahal
+# Hi, 
 
 I build small tools for work I do on my own devices: searching notes, checking downloads, comparing model answers, and running AI offline.
 
