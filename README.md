@@ -1,30 +1,27 @@
-# Hi, I'm Shahal 👋
+# Hi, I’m Shahal
 
-I build small, honest tools that run on your own device: offline browser apps, local AI on a USB stick, and setups for retro Linux handhelds. No accounts, no uploads, no hype — every README says what a tool does *and* what it doesn't.
+I build small tools for work I do on my own devices: searching notes, checking downloads, comparing model answers, and running AI offline.
 
-## Try them in your browser
+## Try a tool
 
-| App | What it does |
-|---|---|
-| [**Document Desk**](https://shahal806.github.io/document-desk/) | Find the exact passage in a manual or notes, with line-number citations. Nothing is uploaded. |
-| [**Local SHA-256 Checker**](https://shahal806.github.io/checksum-verify-local/) | Check a download against the publisher's fingerprint, entirely on your machine. |
-| [**Local Model Scorecard**](https://shahal806.github.io/local-model-scorecard/) | Blind-grade two AI answers side by side, then reveal which was which. |
+| Project | Try it | What it does |
+| --- | --- | --- |
+| **Document Desk** | [Web app](https://shahal806.github.io/document-desk/) · [Source](https://github.com/Shahal806/document-desk) | Find exact passages in text or Markdown, with line numbers. Files stay in your browser. |
+| **Local Model Scorecard** | [Web app](https://shahal806.github.io/local-model-scorecard/) · [Source](https://github.com/Shahal806/local-model-scorecard) | Score two answers blind, then reveal which was which. |
+| **Local SHA-256 Checker** | [Web app](https://shahal806.github.io/checksum-verify-local/) · [Source](https://github.com/Shahal806/checksum-verify-local) | Compare a downloaded file with the checksum its publisher provided. |
 
-## Command-line utilities
+## Run it locally
 
-- [**folder-diff-report**](https://github.com/Shahal806/folder-diff-report) — check a backup or copy against the original without modifying either folder.
-- [**jsonl-clean-check**](https://github.com/Shahal806/jsonl-clean-check) — check a JSON Lines export line by line before importing it; never edits the input.
-- [**retro-library-check**](https://github.com/Shahal806/retro-library-check) — see what's in a game library before reorganising it; read-only.
+- [Pocket Llama Portable](https://github.com/Shahal806/pocket-llama-portable) — a Windows launcher and guide for running a small Qwen model offline from a USB drive.
+- [Multilingual Eval Cards](https://github.com/Shahal806/tri-lingual-eval-cards) — 18 prompts across English, Malayalam, Tamil, Hindi, Arabic, and Spanish. A quick check for lookup, arithmetic, and knowing when information is missing.
 
-## Local AI
+## Command-line tools
 
-- [**pocket-llama-portable**](https://github.com/Shahal806/pocket-llama-portable) — run a small Qwen model offline on any Windows PC from a USB drive.
-- [**tri-lingual-eval-cards**](https://github.com/Shahal806/tri-lingual-eval-cards) — nine short prompts to test a model in English, Malayalam and Tamil.
+- [Folder Diff Report](https://github.com/Shahal806/folder-diff-report) — compare paths and file sizes in two folders without changing them.
+- [JSONL Clean Check](https://github.com/Shahal806/jsonl-clean-check) — spot invalid JSON lines, missing fields, and duplicate IDs before importing a dataset.
+- [Retro Library Check](https://github.com/Shahal806/retro-library-check) — see what’s in a game library before reorganising it.
 
-## Retro handhelds
+## Elsewhere
 
-Firmware and tooling forks for the R36S and similar Linux handhelds: [dArkOS-MAK](https://github.com/Shahal806/dArkOS-MAK), [r36_26_UNOFL-OS](https://github.com/Shahal806/r36_26_UNOFL-OS), [R36S game compatibility lists](https://github.com/Shahal806/R36S-Game-Compatibility-Lists), [PortMaster](https://github.com/Shahal806/PortMaster).
-
----
-
-Interests: privacy-first tools · Linux and home-lab security · local LLMs · retro gaming
+- **Hugging Face:** [Document Desk](https://huggingface.co/spaces/sharah/document-desk), [Local Model Scorecard](https://huggingface.co/spaces/sharah/local-model-scorecard), and the [original three-language eval set](https://huggingface.co/datasets/sharah/tri-lingual-eval-cards).
+- **Retro handheld forks:** [dArkOS-MAK](https://github.com/Shahal806/dArkOS-MAK), [R36S compatibility lists](https://github.com/Shahal806/R36S-Game-Compatibility-Lists), and [PortMaster](https://github.com/Shahal806/PortMaster).
