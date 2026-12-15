@@ -1,30 +1,24 @@
-# Hi, I'm Shahal 👋
+### Hi, I'm Shahal
 
-I build small, honest tools that run on your own device: offline browser apps, local AI on a USB stick, and setups for retro Linux handhelds. No accounts, no uploads, no hype — every README says what a tool does *and* what it doesn't.
+I make small tools that run on your own machine, mostly in the browser or the terminal. Most of my spare time goes into local LLMs and cheap Linux handhelds.
 
-## Try them in your browser
+**Browser apps.** Open the page and use it. Your files stay on your computer.
 
-| App | What it does |
-|---|---|
-| [**Document Desk**](https://shahal806.github.io/document-desk/) | Find the exact passage in a manual or notes, with line-number citations. Nothing is uploaded. |
-| [**Local SHA-256 Checker**](https://shahal806.github.io/checksum-verify-local/) | Check a download against the publisher's fingerprint, entirely on your machine. |
-| [**Local Model Scorecard**](https://shahal806.github.io/local-model-scorecard/) | Blind-grade two AI answers side by side, then reveal which was which. |
+- [Document Desk](https://shahal806.github.io/document-desk/): find a passage in a manual or your notes and see the exact line numbers it came from. Also on [Hugging Face](https://huggingface.co/spaces/sharah/document-desk).
+- [Local Model Scorecard](https://shahal806.github.io/local-model-scorecard/): compare two AI answers blind, score them, then see which was which. Also on [Hugging Face](https://huggingface.co/spaces/sharah/local-model-scorecard).
+- [SHA-256 Checker](https://shahal806.github.io/checksum-verify-local/): check a download against the hash its publisher gave you.
 
-## Command-line utilities
+**Command line.** Plain Python, nothing to install.
 
-- [**folder-diff-report**](https://github.com/Shahal806/folder-diff-report) — check a backup or copy against the original without modifying either folder.
-- [**jsonl-clean-check**](https://github.com/Shahal806/jsonl-clean-check) — check a JSON Lines export line by line before importing it; never edits the input.
-- [**retro-library-check**](https://github.com/Shahal806/retro-library-check) — see what's in a game library before reorganising it; read-only.
+- [folder-diff-report](https://github.com/Shahal806/folder-diff-report): compare a backup with the original folder.
+- [jsonl-clean-check](https://github.com/Shahal806/jsonl-clean-check): catch broken lines in a JSONL file before you import it.
+- [retro-library-check](https://github.com/Shahal806/retro-library-check): see what's in a ROM folder before you reorganise it.
 
-## Local AI
+**Local AI**
 
-- [**pocket-llama-portable**](https://github.com/Shahal806/pocket-llama-portable) — run a small Qwen model offline on any Windows PC from a USB drive.
-- [**tri-lingual-eval-cards**](https://github.com/Shahal806/tri-lingual-eval-cards) — nine short prompts to test a model in English, Malayalam and Tamil.
+- [pocket-llama-portable](https://github.com/Shahal806/pocket-llama-portable): a small Qwen model running offline on a Windows PC, straight from a USB stick.
+- [tri-lingual-eval-cards](https://github.com/Shahal806/tri-lingual-eval-cards): nine quick prompts to see how a model copes with English, Malayalam and Tamil. Also a [dataset on Hugging Face](https://huggingface.co/datasets/sharah/tri-lingual-eval-cards).
 
-## Retro handhelds
+**Handhelds.** I spend more time than I should on the R36S. Forks and notes: [dArkOS-MAK](https://github.com/Shahal806/dArkOS-MAK), [r36_26_UNOFL-OS](https://github.com/Shahal806/r36_26_UNOFL-OS), [game compatibility lists](https://github.com/Shahal806/R36S-Game-Compatibility-Lists), [PortMaster](https://github.com/Shahal806/PortMaster).
 
-Firmware and tooling forks for the R36S and similar Linux handhelds: [dArkOS-MAK](https://github.com/Shahal806/dArkOS-MAK), [r36_26_UNOFL-OS](https://github.com/Shahal806/r36_26_UNOFL-OS), [R36S game compatibility lists](https://github.com/Shahal806/R36S-Game-Compatibility-Lists), [PortMaster](https://github.com/Shahal806/PortMaster).
-
----
-
-Interests: privacy-first tools · Linux and home-lab security · local LLMs · retro gaming
+More of my stuff on Hugging Face: [huggingface.co/sharah](https://huggingface.co/sharah)
