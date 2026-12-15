@@ -12,6 +12,7 @@ I build small tools for work I do on my own devices: searching notes, checking d
 
 ## Run it locally
 
+- [Local Reference Assistant](https://github.com/Shahal806/local-reference-assistant) — run Qwen3 locally for code-only responses or practical advice, with optional read-only Excel and CSV references. [Download the model](https://huggingface.co/sharah/local-reference-assistant).
 - [Pocket Llama Portable](https://github.com/Shahal806/pocket-llama-portable) — a Windows launcher and guide for running a small Qwen model offline from a USB drive.
 - [Multilingual Eval Cards](https://github.com/Shahal806/tri-lingual-eval-cards) — 18 prompts across English, Malayalam, Tamil, Hindi, Arabic, and Spanish. A quick check for lookup, arithmetic, and knowing when information is missing.
 
