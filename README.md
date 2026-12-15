@@ -1,6 +1,35 @@
-# Hi, 
+# Kaizen
 
 I build small tools for work I do on my own devices: searching notes, checking downloads, comparing model answers, and running AI offline.
+
+## Featured projects
+
+<details>
+<summary>Document Desk</summary>
+
+[![Document Desk project illustration](assets/document.svg)](https://shahal806.github.io/document-desk/)
+
+Find exact passages with line numbers. [Open demo](https://shahal806.github.io/document-desk/) · [Source](https://github.com/Shahal806/document-desk)
+
+</details>
+
+<details>
+<summary>Local Model Scorecard</summary>
+
+[![Local Model Scorecard project illustration](assets/scorecard.svg)](https://huggingface.co/spaces/sharah/local-model-scorecard)
+
+Compare two answers blind, then reveal the result. [Open demo](https://huggingface.co/spaces/sharah/local-model-scorecard) · [Source](https://github.com/Shahal806/local-model-scorecard)
+
+</details>
+
+<details>
+<summary>Pocket Llama Portable</summary>
+
+[![Pocket Llama Portable project illustration](assets/pocket.svg)](https://huggingface.co/sharah/pocket-llama-qwen25-1.5b)
+
+Run Qwen offline on Windows, from a USB drive. [Open model page](https://huggingface.co/sharah/pocket-llama-qwen25-1.5b) · [Source](https://github.com/Shahal806/pocket-llama-portable)
+
+</details>
 
 ## Try a tool
 
