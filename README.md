@@ -14,6 +14,7 @@ Built for everyday problems, without unnecessary dependencies or cloud reliance.
 
 | Project | Try it | What it does |
 | --- | --- | --- |
+| **FixMyDoc** | [Web app](https://shahal806.github.io/fixmydoc/) · [Source](https://github.com/Shahal806/fixmydoc) | Private, offline-ready PDF and document studio in your browser. Merge, split, compress, edit, redact, OCR, and convert with zero uploads. |
 | **Document Desk** | [Web app](https://shahal806.github.io/document-desk/) · [Source](https://github.com/Shahal806/document-desk) | Find exact passages in text or Markdown, with line numbers. Files stay in your browser. |
 | **Local Model Scorecard** | [Web app](https://shahal806.github.io/local-model-scorecard/) · [Source](https://github.com/Shahal806/local-model-scorecard) | Score two answers blind, then reveal which was which. |
 | **Local SHA-256 Checker** | [Web app](https://shahal806.github.io/checksum-verify-local/) · [Source](https://github.com/Shahal806/checksum-verify-local) | Compare a downloaded file with the checksum its publisher provided. |
