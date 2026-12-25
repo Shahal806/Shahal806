@@ -1,8 +1,20 @@
 # Shahal (Kaizen)
 
-Independent developer building private, offline-first software — zero-upload browser studios, native desktop apps, and focused command-line utilities.
+Independent developer. I make small games, private browser tools, desktop apps and command-line utilities that run on your own machine.
 
 **Website:** [shahal806.github.io](https://shahal806.github.io/)
+
+---
+
+## Games
+
+### [Last Bar](https://shahal806.github.io/workshop/projects/last-bar/)
+
+<a href="https://shahal806.github.io/workshop/projects/last-bar/#watch"><img src="https://raw.githubusercontent.com/Shahal806/lastbar/main/media/gameplay.gif" width="360" alt="Last Bar: finding the charger with short flashes of light"></a>
+
+A maze game where the battery is your only light. Ten levels, and a new maze every time.
+
+[Play in browser](https://shahal806.github.io/last-bar/) · [Gameplay video](https://shahal806.github.io/workshop/projects/last-bar/#watch) · [Windows](https://shahal806.github.io/workshop/projects/last-bar/#windows) · [R36S and PortMaster](https://shahal806.github.io/workshop/projects/last-bar/#handheld) · [Chrome extension](https://shahal806.github.io/workshop/projects/last-bar/#extension) · [Source](https://github.com/Shahal806/lastbar)
 
 ---
 
