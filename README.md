@@ -8,13 +8,19 @@ Independent developer. I make small games, private browser tools, desktop apps a
 
 ## Games
 
+### [Wakethief](https://shahal806.github.io/wakethief/)
+
+Fly in the wake of five warships to refuel, board each ship and destroy its core before the fleet reaches the harbour.
+
+[Play in browser](https://shahal806.github.io/wakethief/) · [Source](https://github.com/Shahal806/wakethief)
+
 ### [Last Bar](https://shahal806.github.io/workshop/projects/last-bar/)
 
 <a href="https://shahal806.github.io/workshop/projects/last-bar/#watch"><img src="https://raw.githubusercontent.com/Shahal806/lastbar/main/media/gameplay.gif" width="360" alt="Last Bar: finding the charger with short flashes of light"></a>
 
 A maze game where the battery is your only light. Ten levels, and a new maze every time.
 
-[Play in browser](https://shahal806.github.io/last-bar/) · [Gameplay video](https://shahal806.github.io/workshop/projects/last-bar/#watch) · [Windows](https://shahal806.github.io/workshop/projects/last-bar/#windows) · [R36S and PortMaster](https://shahal806.github.io/workshop/projects/last-bar/#handheld) · [Chrome extension](https://shahal806.github.io/workshop/projects/last-bar/#extension) · [Source](https://github.com/Shahal806/lastbar)
+[Play in browser](https://shahal806.github.io/last-bar/) · [Gameplay video](https://shahal806.github.io/workshop/projects/last-bar/#watch) · [Windows](https://shahal806.github.io/workshop/projects/last-bar/#windows) · [R36S and PortMaster](https://shahal806.github.io/workshop/projects/last-bar/#handheld) · [Chrome extension (unavailable)](https://shahal806.github.io/workshop/projects/last-bar/#extension) · [Source](https://github.com/Shahal806/lastbar)
 
 ---
 
@@ -24,7 +30,7 @@ Everything runs directly in your browser with zero file uploads:
 
 | Project | Links | What It Does |
 | --- | --- | --- |
-| **FixMyDoc** | [Launch](https://shahal806.github.io/fixmydoc/) · [Source](https://github.com/Shahal806/fixmydoc) | 48 standalone PDF & document tools (merge, split, compress, edit, redact, protect, OCR, Word/Excel/Markdown/JSON) — offline-ready with UTF-8 & Arabic PDF support. |
+| **FixMyDoc** | [Launch](https://shahal806.github.io/fixmydoc/) · [Source](https://github.com/Shahal806/fixmydoc) | PDF and document tools (merge, split, compress, edit, redact, protect, OCR, Word/Excel/Markdown/JSON) — offline-ready with UTF-8 & Arabic PDF support. |
 | **Document Desk** | [Launch](https://shahal806.github.io/document-desk/) · [Source](https://github.com/Shahal806/document-desk) | Search local text or Markdown manuals and cite exact line numbers without uploading files. |
 | **Local Model Scorecard** | [Launch](https://shahal806.github.io/local-model-scorecard/) · [Source](https://github.com/Shahal806/local-model-scorecard) | Grade two answers side-by-side blind before revealing their labels. |
 | **Local SHA-256 Checker** | [Launch](https://shahal806.github.io/checksum-verify-local/) · [Source](https://github.com/Shahal806/checksum-verify-local) | Verify downloaded files against a published SHA-256 fingerprint locally in your browser. |
